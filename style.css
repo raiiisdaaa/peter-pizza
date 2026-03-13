@@ -1,0 +1,207 @@
+/* ========== GENERAL STYLES ========== */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fae0a2;
+    color: #333;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+h1 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 4.5em;
+    color: #ff5203; /* Fill color */
+    -webkit-text-stroke: 0.5px #fff; /* Outline thickness & color */
+    text-align: center;
+    margin-top: 20px;
+}
+
+header p {
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* ========== NAVIGATION ========== */
+nav {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0077cc;
+    font-weight: bold;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ff6600;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+    text-align: center;
+    background-color: #fff0e6;
+    padding: 40px 20px;
+    border-radius: 15px;
+    margin: 0 20px 40px 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.hero h2 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 2.5em;
+    color: #ff6600;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+}
+
+/* ========== FAMILY SECTION ========== */
+.family-hero {
+    text-align: center;
+    background: #ffe680; 
+    padding: 40px 20px;
+    border-radius: 15px;
+    margin: 30px 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.family-hero h2 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 2.5em;
+    color: #ff6600;
+    margin-bottom: 15px;
+}
+
+.family-hero p {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+}
+
+.family-hero img.family-pic {
+    width: 90%;
+    max-width: 1000px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.family-hero img.family-pic:hover {
+    transform: scale(1.02);
+}
+
+/* ========== CHARACTER CARDS ========== */
+.characters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.character-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.character-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.character-card h3 {
+    font-family: 'Fredoka One', cursive;
+    color: #ff6600;
+    margin-bottom: 5px;
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ========== LATEST ADVENTURES CARDS ========== */
+.adventures {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.adventure-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.adventure-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.adventure-card h3 {
+    font-family: 'Fredoka One', cursive;
+    color: #ff6600;
+    margin-bottom: 10px;
+}
+
+.adventure-card p {
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+.adventure-card a {
+    text-decoration: none;
+    color: #0077cc;
+    font-weight: bold;
+}
+
+.adventure-card a:hover {
+    color: #cc0000;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    text-align: center;
+    background: #ff6600;
+    color: #fff;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+    .characters, .adventures {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .character-card, .adventure-card {
+        width: 80%;
+    }
+
+    .family-hero img.family-pic {
+        width: 95%;
+    }
+}
